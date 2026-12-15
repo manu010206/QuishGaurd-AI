@@ -45,10 +45,10 @@ class _ScannerScreenState extends State<ScannerScreen>
   // http://10.0.2.2:8000
   //
   // For a real phone, use your laptop LAN IP, example:
-  // http://192.168.1.20:8000
+  // https://solid-robot-5v4qrx6p44ggcv5ww-8000.app.github.dev
   static const String backendBaseUrl = String.fromEnvironment(
     'BACKEND_URL',
-    defaultValue: 'http://192.168.1.20:8000',
+    defaultValue: 'https://solid-robot-5v4qrx6p44ggcv5ww-8000.app.github.dev',
   );
 
   // /api/v2/* routes only exist in the UPDATED backend. An old backend returns

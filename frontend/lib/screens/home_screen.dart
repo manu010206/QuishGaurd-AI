@@ -27,7 +27,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   static const String backendBaseUrl = String.fromEnvironment(
     'BACKEND_URL',
-    defaultValue: 'http://192.168.1.20:8000',
+    defaultValue: 'https://solid-robot-5v4qrx6p44ggcv5ww-8000.app.github.dev',
   );
   static String get healthUrl => '$backendBaseUrl/api/v2/health';
 
